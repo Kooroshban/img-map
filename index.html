@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>img map</title>
+  </head>
+  <body>
+    <main>
+      <div>
+        <h1>image map</h1>
+        <p>
+          Click on the computer, the phone, or the cup of coffee to go to a new
+          page and read more about the topic:
+        </p>
+      </div>
+      <img src="lap.png" usemap="#image-map" />
+
+      <map name="image-map">
+        <area
+          target="_blank"
+          alt="bay laptop"
+          title="bay laptop"
+          href="https://www.digikala.com/landing/laptop/"
+          coords="35,41,270,351"
+          shape="rect"
+        />
+        <area
+          target="_blank"
+          alt="bay phone "
+          title="bay phone "
+          href="https://www.digikala.com/search/category-mobile-phone/"
+          coords="293,173,333,247"
+          shape="rect"
+        />
+        <area
+          target="_blank"
+          alt="caffe"
+          title="caffe"
+          href="https://www.digikala.com/search/?q=coffee"
+          coords="338,301,42"
+          shape="circle"
+        />
+      </map>
+    </main>
+  </body>
+</html>
